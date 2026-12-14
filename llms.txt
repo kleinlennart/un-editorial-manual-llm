@@ -6,12 +6,12 @@ Usage notes:
 
 - Each link points to a verbatim Markdown copy of one manual page; the `source_url` in its front matter is the canonical un.org page.
 - The online Oxford Dictionary (British English) is the spelling authority; the Spelling page lists United Nations preferences and exceptions.
-- Mirror of the English manual. Last upstream content change: 2026-11-15.
+- Mirror of the English manual. Last upstream content change: 2026-12-14.
 - All pages in one file: [llms-full.txt](https://kleinlennart.github.io/un-editorial-manual-llm/llms-full.txt)
 
 ## Editorial guidelines
 
-- [Instructions for the preparation of official documents](https://kleinlennart.github.io/un-editorial-manual-llm/en/instr-prep-docs.md): Editorial directive ST/CS/SER.A/45 sets out the Secretariat policy on the preparation of documents.
+- [Instructions for the preparation of official documents](https://kleinlennart.github.io/un-editorial-manual-llm/en/instr-prep-docs.md): Editorial directive ST/CS/SER.A/45/Rev.1 sets out the Secretariat policy on the preparation of documents.
 - [Country names and currencies](https://kleinlennart.github.io/un-editorial-manual-llm/en/country-names.md): Country names and currencies are listed in the United Nations Multilingual Terminology Database (UNTERM).
 - [Footnotes and other references](https://kleinlennart.github.io/un-editorial-manual-llm/en/footnotes/index.md)
 - [Footnotes and other references: I. Introduction](https://kleinlennart.github.io/un-editorial-manual-llm/en/footnotes/chap-01.md): Footnotes and text notes (references given in parentheses within the text) are used:

@@ -16,10 +16,10 @@
       "group": "Editorial guidelines",
       "source_url": "https://www.un.org/dgacm/en/content/editorial-manual/instr-prep-docs",
       "path": "en/instr-prep-docs.md",
-      "sha256": "477494ac5005ba7f8bd207b861ac9e9f275a73341e2e4ff810e6dbeb51b4ce1d",
-      "last_changed": "2026-11-15",
-      "chars": 5081,
-      "description": "Editorial directive ST/CS/SER.A/45 sets out the Secretariat policy on the preparation of documents."
+      "sha256": "2dc21156bdafbfc53250f0f53b479910b416cfbd71007277e7beef3bd412fb96",
+      "last_changed": "2026-12-14",
+      "chars": 5053,
+      "description": "Editorial directive ST/CS/SER.A/45/Rev.1 sets out the Secretariat policy on the preparation of documents."
     },
     {
       "slug": "country-names",
@@ -324,9 +324,9 @@
       "group": "Style",
       "source_url": "https://www.un.org/dgacm/en/content/editorial-manual/spelling",
       "path": "en/spelling.md",
-      "sha256": "8150e7a48827d5a7e5c4a55cb069fe45188f8aff185c46edb79f5f58fb8cae4d",
-      "last_changed": "2026-11-15",
-      "chars": 34813,
+      "sha256": "46f75bfca792d15e39300e590b025b682700121a2b38e4f92974322637a70ffc",
+      "last_changed": "2026-12-14",
+      "chars": 34809,
       "description": "The online Oxford Dictionary (https://premium.oxforddictionaries.com/english/) (set to British English) is the current authority for spelling in the United Nations."
     },
     {
@@ -478,9 +478,9 @@
       "group": "About the manual",
       "source_url": "https://www.un.org/dgacm/en/content/editorial-manual/updates",
       "path": "en/updates.md",
-      "sha256": "ab4cf850d7a666382c61f8ca03b21976551ccd093e0e8a16667009bc0e40a45c",
-      "last_changed": "2026-11-15",
-      "chars": 48272,
+      "sha256": "472dae0bc0c6cdaef5f4014b4d9e3b794dd5086672d57daf28a15a876094ae2d",
+      "last_changed": "2026-12-14",
+      "chars": 48494,
       "description": ""
     }
   ],

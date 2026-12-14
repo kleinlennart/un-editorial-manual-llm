@@ -2,8 +2,8 @@
 title: Updates
 group: About the manual
 source_url: https://www.un.org/dgacm/en/content/editorial-manual/updates
-last_changed: '2026-11-15'
-sha256: ab4cf850d7a666382c61f8ca03b21976551ccd093e0e8a16667009bc0e40a45c
+last_changed: '2026-12-14'
+sha256: 472dae0bc0c6cdaef5f4014b4d9e3b794dd5086672d57daf28a15a876094ae2d
 disclaimer: Unofficial mirror. © United Nations. Always check the source_url.
 ---
 
@@ -11,6 +11,7 @@ disclaimer: Unofficial mirror. © United Nations. Always check the source_url.
 
 | **Date** | **Page** | **Change** |
 |---|---|---|
+| 16 November | [Instructions for the preparation of official documents](instr-prep-docs.md) | Links updated for the Secretariat policy on the preparation of official documents and the DGACM guide to document submission |
 | 23 October | [Abbreviations](abbreviations.md#S) | The following entry was added: <br>GNI: gross national income |
 | 9 October | [Resolutions](res-dec-index.md) | Guidance was updated |
 | 2 October | [Paragraphs and subparagraphs](para-subpara.md) | The entry "Identification of alternative and additional text and paragraphs" was updated |

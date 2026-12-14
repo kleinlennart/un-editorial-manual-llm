@@ -2,8 +2,8 @@
 title: Instructions for the preparation of official documents
 group: Editorial guidelines
 source_url: https://www.un.org/dgacm/en/content/editorial-manual/instr-prep-docs
-last_changed: '2026-11-15'
-sha256: 477494ac5005ba7f8bd207b861ac9e9f275a73341e2e4ff810e6dbeb51b4ce1d
+last_changed: '2026-12-14'
+sha256: 2dc21156bdafbfc53250f0f53b479910b416cfbd71007277e7beef3bd412fb96
 disclaimer: Unofficial mirror. © United Nations. Always check the source_url.
 ---
 
@@ -11,7 +11,7 @@ disclaimer: Unofficial mirror. © United Nations. Always check the source_url.
 
 ### Secretariat policy on the preparation of official documents
 
-Editorial directive [ST/CS/SER.A/45](https://documents.un.org/doc/undoc/gen/n24/279/64/pdf/n2427964.pdf) sets out the Secretariat policy on the preparation of documents.
+Editorial directive [ST/CS/SER.A/45/Rev.1](http://docs.un.org/en/st/CS/SER.A/45/Rev.1) sets out the Secretariat policy on the preparation of documents.
 
 ### Length of reports
 
@@ -19,7 +19,7 @@ Reports originating in the Secretariat must not exceed 8,500 words in length (10
 
 ### Format
 
-Manuscripts should be transmitted for processing in electronic form. For technical specifications on format and media to be used in preparing documents at Headquarters, see the latest version of the **[DGACM guide to document submission](https://www.un.org/dgacm/sites/www.un.org.dgacm/files/Documents_Editorial_manual/dgacm_sub_guide.pdf)**.
+Manuscripts should be transmitted for processing in electronic form. For technical specifications on format and media to be used in preparing documents at Headquarters, see the latest version of the **[DGACM guide to document submission](https://www.un.org/dgacm/sites/www.un.org.dgacm/files/Documents/dgacm_submission_guide.pdf)**.
 
 For documents prepared at offices away from Headquarters, click on the links below:
 

@@ -283,7 +283,7 @@
       "status": 200,
       "title": "Instructions for the preparation of official documents",
       "group": "Editorial guidelines",
-      "body_sha256": "88d46a50f8782d883be6e7432f9072e84328439a0de83d1a8fb9ba07cc917f8d",
+      "body_sha256": "ab3c64251a6b1beae9717a79b22569ebb359861277ed3768e7f42c9b1272e283",
       "links": [
         "abbreviations",
         "headings",
@@ -458,7 +458,7 @@
       "status": 200,
       "title": "Spelling",
       "group": "Style",
-      "body_sha256": "942985f9d67498051faf9eb85c80b0342883272c51d7b3660211d4788f1b0dc3",
+      "body_sha256": "a1e8c8f155798f965919f2cc0936333a297806891ddb26da6856b77e1d5b86b3",
       "links": []
     },
     {
@@ -479,7 +479,7 @@
       "status": 200,
       "title": "Updates | Department for General Assembly and Conference Management",
       "group": null,
-      "body_sha256": "c1be178e1dde2cc22f0adea62e65732e3896574fe60d7c935f09cb52cd119063",
+      "body_sha256": "cef4808dde34e09207ff764a216feea6ac32932e44232b93373998d3b098f177",
       "links": [
         "abbreviations",
         "addenda",

@@ -4,13 +4,13 @@
 
 ---
 
-<!-- page: instr-prep-docs | source: https://www.un.org/dgacm/en/content/editorial-manual/instr-prep-docs | last_changed: 2026-11-15 -->
+<!-- page: instr-prep-docs | source: https://www.un.org/dgacm/en/content/editorial-manual/instr-prep-docs | last_changed: 2026-12-14 -->
 
 # Instructions for the preparation of official documents
 
 ### Secretariat policy on the preparation of official documents
 
-Editorial directive [ST/CS/SER.A/45](https://documents.un.org/doc/undoc/gen/n24/279/64/pdf/n2427964.pdf) sets out the Secretariat policy on the preparation of documents.
+Editorial directive [ST/CS/SER.A/45/Rev.1](http://docs.un.org/en/st/CS/SER.A/45/Rev.1) sets out the Secretariat policy on the preparation of documents.
 
 ### Length of reports
 
@@ -18,7 +18,7 @@ Reports originating in the Secretariat must not exceed 8,500 words in length (10
 
 ### Format
 
-Manuscripts should be transmitted for processing in electronic form. For technical specifications on format and media to be used in preparing documents at Headquarters, see the latest version of the **[DGACM guide to document submission](https://www.un.org/dgacm/sites/www.un.org.dgacm/files/Documents_Editorial_manual/dgacm_sub_guide.pdf)**.
+Manuscripts should be transmitted for processing in electronic form. For technical specifications on format and media to be used in preparing documents at Headquarters, see the latest version of the **[DGACM guide to document submission](https://www.un.org/dgacm/sites/www.un.org.dgacm/files/Documents/dgacm_submission_guide.pdf)**.
 
 For documents prepared at offices away from Headquarters, click on the links below:
 
@@ -5857,7 +5857,7 @@ Short passages from resolutions and decisions or from previously issued reports 
 
 ---
 
-<!-- page: spelling | source: https://www.un.org/dgacm/en/content/editorial-manual/spelling | last_changed: 2026-11-15 -->
+<!-- page: spelling | source: https://www.un.org/dgacm/en/content/editorial-manual/spelling | last_changed: 2026-12-14 -->
 
 # Spelling
 
@@ -7055,7 +7055,7 @@ Compound adjectives in which the first word ends in –ly are not hyphenated (e.
 
 |  |  |
 |---|---|
-| \*\*qadi<br>quater<br>quinquies or quinquiens | \*\*\*Qur'an<br>\*\*Qur'anic |
+| \*\*qadi<br>quater<br>quinquies or quinquiens | \*\*Qur'an<br>\*Qur'anic |
 
 ## R {#r}
 
@@ -8836,12 +8836,13 @@ Prepared and maintained for the United Nations under the authority of the releva
 
 ---
 
-<!-- page: updates | source: https://www.un.org/dgacm/en/content/editorial-manual/updates | last_changed: 2026-11-15 -->
+<!-- page: updates | source: https://www.un.org/dgacm/en/content/editorial-manual/updates | last_changed: 2026-12-14 -->
 
 # Updates
 
 | **Date** | **Page** | **Change** |
 |---|---|---|
+| 16 November | [Instructions for the preparation of official documents](instr-prep-docs.md) | Links updated for the Secretariat policy on the preparation of official documents and the DGACM guide to document submission |
 | 23 October | [Abbreviations](abbreviations.md#S) | The following entry was added: <br>GNI: gross national income |
 | 9 October | [Resolutions](res-dec-index.md) | Guidance was updated |
 | 2 October | [Paragraphs and subparagraphs](para-subpara.md) | The entry "Identification of alternative and additional text and paragraphs" was updated |

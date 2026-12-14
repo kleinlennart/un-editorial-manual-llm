@@ -2,8 +2,8 @@
 title: Spelling
 group: Style
 source_url: https://www.un.org/dgacm/en/content/editorial-manual/spelling
-last_changed: '2026-11-15'
-sha256: 8150e7a48827d5a7e5c4a55cb069fe45188f8aff185c46edb79f5f58fb8cae4d
+last_changed: '2026-12-14'
+sha256: 46f75bfca792d15e39300e590b025b682700121a2b38e4f92974322637a70ffc
 disclaimer: Unofficial mirror. © United Nations. Always check the source_url.
 ---
 
@@ -1203,7 +1203,7 @@ Compound adjectives in which the first word ends in –ly are not hyphenated (e.
 
 |  |  |
 |---|---|
-| \*\*qadi<br>quater<br>quinquies or quinquiens | \*\*\*Qur'an<br>\*\*Qur'anic |
+| \*\*qadi<br>quater<br>quinquies or quinquiens | \*\*Qur'an<br>\*Qur'anic |
 
 ## R {#r}
 
